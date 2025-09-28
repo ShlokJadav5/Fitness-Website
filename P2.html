@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>FIT CLUB</title>
+    <link rel="stylesheet" href="P2.css">
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script>
+        $(document).ready(function () 
+        {
+            $(".card").on("mouseenter", function () 
+             {
+             $(this).addClass("selected").siblings().removeClass("selected");
+            });
+        });
+
+    </script>
+
+</head>
+<body>
+    <section id="banner">
+        <img src="Images/LOGO.png" class="logo">
+
+        <div class="container">
+            <div class="card">
+              <div class="card__icon">
+                <img src="Images/I1.png" alt="icon.png" />
+              </div>
+              <h6>FAT LOSS</h6>
+              <ul>
+                <li>Calouries: 2200</li>
+                <li>Protien: 100 gm</li>
+                <li>Carbs: 500 gm</li>
+                <li>Fats: 50 gm</li>
+              </ul>
+            </div>
+            <div class="card selected">
+              <div class="card__icon">
+                <img src="Images/I2.png" alt="icon.png" />
+              </div>
+              <h6>WEIGHT GAIN</h6>
+              <ul>
+                <li>Calouries: 3000</li>
+                <li>Protien: 150 gm</li>
+                <li>Carbs: 800 gm</li>
+                <li>Fats: 100 gm</li>
+              </ul>
+            </div>
+            <div class="card">
+              <div class="card__icon">
+                <img src="Images/I3.png" alt="icon.png" />
+              </div>
+              <h6>MAINTAIN IT</h6>
+              <ul>
+                <li>Calouries: 2500</li>
+                <li>Protien: 125 gm</li>
+                <li>Carbs: 650 gm</li>
+                <li>Fats: 80 gm</li>
+              </ul>
+            </div>
+          </div>
+</section>
+</body>
+</html>
